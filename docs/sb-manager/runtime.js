@@ -14337,9 +14337,9 @@ var defaultTabs = [createCanvasTab()], defaultTools = [menuTool, remountTool], d
 ]), { PREVIEW_URL } = scope, splitTitleAddExtraSpace = (input) => input.split("/").join(" / ").replace(/\s\s/, " "), getDescription = (item) => {
   if (item?.type === "story" || item?.type === "docs") {
     let { title: title2, name } = item;
-    return title2 && name ? splitTitleAddExtraSpace(`${title2} - ${name} \u22C5 Storybook`) : "Storybook";
+    return title2 && name ? splitTitleAddExtraSpace(`${title2} - ${name} \u22C5 Multi-Brand Design System`) : "Multi-Brand Design System";
   }
-  return item?.name ? `${item.name} \u22C5 Storybook` : "Storybook";
+  return item?.name ? `${item.name} \u22C5 Multi-Brand Design System` : "Multi-Brand Design System";
 }, mapper4 = ({
   api,
   state
