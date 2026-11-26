@@ -1,0 +1,1 @@
+:where(.mbds-overlay){--mbds-overlay-gap:var(--spacing-xs);z-index:1000;margin:0;position:fixed;inset:auto}:where(.mbds-overlay[popover]){color:inherit;background:0 0;border:0;width:auto;height:auto;padding:0;overflow:visible}
